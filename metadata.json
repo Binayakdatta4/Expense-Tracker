@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "A clean, responsive personal expense tracker with category and month filtering, form validation, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
